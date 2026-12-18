@@ -1,36 +1,75 @@
-Format:
-	<Prompt>
-	// <What it was used for> - <Alterations made>
+AI Prompts: These are summarized due to either including code or being split into many different prompts
 
-Prompts:
+Is there a way to optimize this code [Old rotation code]
 
-Create a 5 x 12 level with walls on the border with the player starting on the left and a 1x1 box on the right next to a pressure plate. Only give the code to set up the level.
-// First level - exists mostly unchanged
+Why doesn't this work [Part of old collision code]
 
-Make another level to teach the player that all pressure plates must be covered.
-// Scrapped level
+how to find the lengths of the semi-major and semi-minor axis in orbital mechanics with the relative velocity, relative distance, and masses
 
-Make a level with one box (group of boxSquares interconnected) covering multiple pressure plates.
-// Second level - I didn't like the box shape
+What is wrong with this code [Facts about the code that it couldn't know] [Old display code]
 
-Make the box shaped like Row1: 2 1 0, Row2: 0 1 0, Row3: 212, Row4: 020. Where 0 is nothing, 1 is a boxSquare and 2 is a boxSquare the must cover a pressure plate
-// Second level again - Added 1x1 box and corresponding pressure plate
+How to offset the center so that the parent sits at the focus
 
-Create a level where the player starts on the left next to 3 pressure plates with 3 columns of all left one-ways except  for 1 air. And 3 boxes on the right.
-// Third level - Changed right side to be more interesting
+How to get the radians per second of a circular orbit with the masses, and distance assuming the larger object is not effected by the smaller object
 
-Create a level with a box on the right shaped like an "E" with 1 extra square on the bottom of the vertical line. Have pressure plates diagonally up and to the right of the 3 tines of the "E". Have alternating rows of down and up one-ways going from the top down 6 rows (3 pairs) and going from the right of the room to the middle. The solution is for the player to go under the "E" and push it left to un-skewer it from the one-ways to move it up so that it can be moved right onto the pressure plates.
-// Fourth level - Minor touch-ups
+This is some basic code to display Saturn from a top view, improve it only using circles [Temporary code]
 
-Make a level to introduce portals by making the player push an interesting shaped box through a portal. The room should be split in two. The portals should be facing left and right on the same wall at the same height (the portals should have the same x position and the y position of the portal facing right should be 2 more than the leftward facing one) and the portals should be inset into a wall. The box should be 3 squares high and start below the portal. Include pressure plates on the right half of the room
-// Fifth level - More major alterations to the room to make the level work better
+Don't use any helper function
 
-Create a level made up of a 7x13 and a 10x7 rectangle sharing the top right corner with the player starting in the first box with a box shaped like the t piece in tetris. The overlapping (3x3) area of the rectangles should be walls with portals facing the two separate rooms. The second room should have the pressure plates
-// Sixth level - Didn't get the room correct, so I had to change a lot
+Simplify the number of circles used to be a quarter to a third of the number
 
-Create a room with two pairs of portals with one from each pair on the  wall and one directly above it on the ceiling. One pair should have a horizontal s piece (wider than it is tall) (don't use the helper function) halfway through the portal on the left side of the portal. The other portals should have an S piece in the middle of the room. On the right side of each portal have 2 pressure plates in a row
-// Tenth level - Didn't place the portals correctly or the pressure plates. Redesigned the room to work better
+Do a similar thing for jupiter and neptune
 
-Create a level with the player starting in the bottom room (7x9) with a 1x4 box and portals centered on the left and right walls. The top should have a wall on each side so that there is a centered 3-wide gap. In the room above that room have a 1x4 area of pressure plates
-// Eleventh level - Minor tweaks. Claude thought the level was impossible so it rotated the box and pressure plates, so I had to fix that.
+Make a similar visual style on Uranus. Keep in mind that Uranus is on it's side, don't worry about only using circles for this one
 
+Follow a similar style for mercury, no need to only use circles but it should be mainly circles.
+
+Add 5 more craters. Make sure there are craters near the edge of the planet. 
+
+Do the same for Venus and The Sun
+
+Do the same with mars. Make sure to get the ice on the north pole
+
+Make the code for an almost transparent circle as an atmosphere for venus
+
+Create the moon
+
+Show the moon from the north pole instead of the close side
+
+Make the earth
+
+Give code for some lines to add to jupiter, saturn, and neptune like what is on venus. I removed the great red spot and the dark spot on jupiter and neptune so don't bother dodging them
+
+Generate code segments to some variation to saturns rings and add the hexagon at the north pole of saturn
+
+When drawing the rings, rotate(-this.angle) is already called which rotates the planet to the correct angle. Re-generate the ring code accounting for the rotation already applied (this.angle is not bounded between 0 and 2pi). Also change the hexagon to be the 2012-2013 colors
+
+Redo hexLayers to make it more the teal color like in the image [Image of saturns hexagon]
+
+I removed the sun code for the sun spots and prominences. Is there a different way to add detail to the sun
+
+Rewrite the swirl code to add more swirls and like for saturn the sun is rotated by rotate(-this.angle). Rotate the swirls by some multiple of this.angle to add motion
+
+Add swirls (lines) to Uranus where the planets rotation along it's axis is -this.angle
+
+This is the code for Uranus, fix the lines ending at the correct place. [Old uranus code]
+
+Give a ground color for mars in rgb from 0-255
+
+Give a fog color as well
+
+There is a perlin noise generator with layers of different scales and weights. Can you give me an array of scales for each layer of Perlin noise (One unit in the scale is 10x the width of the player and 5x the height). The array of weights has the strength from 0-1 of the layer in scales with the same index. The weights array should sum to 1. Also give a maximum height of the terrain which is in units 1/10th the size of the perlin noise units. Could you give these numbers for the surface of mars
+
+Give all these values for venus
+
+Do the same for mercury. Also the values for max height should be multiplied by 15. Mars would be 150 and venus 90
+
+Do this for the surface of the sun
+
+Give the values for earth. Also give the values for gravity for all the previous celestial bodies and any future ones where earth is -20
+
+Give the values for the moon, jupiter, saturn, uranus, and neptune. Like the sun, take creative liberty at what the gas giants would look like
+
+How to make a function that takes in 2 numbers and deterministically returns a random number
+
+This is in Javascript and is being used for generating perlin noise based on the x and z coordinates
